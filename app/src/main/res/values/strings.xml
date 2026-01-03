@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SmartAttendanceSystem</string>
+    <string-array name="attendance_status">
+        <item>Present</item>
+        <item>Absent</item>
+        <item>Leave</item>
+    </string-array>
+</resources>
